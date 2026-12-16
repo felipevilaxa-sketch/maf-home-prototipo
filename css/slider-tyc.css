@@ -1,0 +1,30 @@
+/* Link "Términos y condiciones" del banner activo, a la izquierda de las flechas */
+.slider-controls-footer { flex-wrap: wrap; }
+
+.slider-tyc {
+  margin-left: auto;
+  margin-right: 24px;
+  font-family: Rubik, sans-serif;
+  font-size: 13px;
+  line-height: 18px;
+  color: #878e9f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+.slider-tyc:hover,
+.slider-tyc:focus-visible { color: #eb0a1e; }
+
+/* Banner sin términos: no mostrar el link */
+.slider-tyc[hidden] { display: none; }
+
+/* Mobile: las flechas rodean los puntos, así que el link baja a su propia línea, centrado */
+@media (max-width: 767.98px) {
+  .slider-tyc {
+    order: 10;
+    flex-basis: 100%;
+    margin: 12px 0 0;
+    text-align: center;
+  }
+}
