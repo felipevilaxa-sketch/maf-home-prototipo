@@ -1,0 +1,68 @@
+/* =========================================================
+   Página de términos y condiciones de un banner.
+   Replica los estilos de https://www.mafchile.com/terminos-condiciones
+   (componente app-terms-conditions).
+   ========================================================= */
+#termsAndConditions .headings h1 {
+  color: #000;
+  font-family: Rubik, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 120%;
+  margin-bottom: 10px;
+}
+#termsAndConditions .headings .description {
+  color: #878e9f;
+  font-size: 12px;
+  line-height: 129%;
+  margin-bottom: 10px;
+}
+#termsAndConditions .border-bottom-gray { border-bottom: 1px solid #878e9f; }
+#termsAndConditions .pre-title {
+  color: #000;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 140%;
+}
+#termsAndConditions .law-article {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f8f8f8;
+  margin: 20px 0;
+}
+#termsAndConditions .law-article > h3 {
+  color: #000;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 140%;
+  margin-bottom: 10px;
+}
+#termsAndConditions .law-article > p,
+#termsAndConditions .law-article > ul {
+  color: #535862;
+  font-size: 16px;
+  line-height: 140%;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+#termsAndConditions .law-article > :last-child { margin-bottom: 0; }
+#termsAndConditions .law-article > ul { padding-left: 20px; }
+#termsAndConditions .law-btn {
+  display: inline-block;
+  border-radius: 30px;
+  border: 1px solid #eb0a1e;
+  padding: 10px 20px;
+  color: #eb0a1e;
+  background: transparent;
+  font-size: 15px;
+  line-height: 140%;
+  text-decoration: none;
+}
+#termsAndConditions .law-btn:hover { background: #eb0a1e; color: #fff; }
+#termsAndConditions .law-actions { margin: 32px 0 64px; }
+
+/* Mobile: el texto justificado deja espacios grandes en columnas angostas */
+@media (max-width: 767.98px) {
+  #termsAndConditions .law-article > p,
+  #termsAndConditions .law-article > ul { text-align: left; }
+}
